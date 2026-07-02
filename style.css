@@ -58,7 +58,6 @@ body {
     -webkit-tap-highlight-color: transparent;
 }
 
-#w-enter:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 black; }
 #w-enter:active { transform: translate(2px, 2px); box-shadow: none; }
 
 /************/
@@ -136,6 +135,13 @@ label {
     transform: scale(0.95);
 }
 
+@media (hover: hover) {
+    #w-enter:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 6px 6px 0 black;
+    }
+}
+
 @media (prefers-color-scheme: dark) {
     body {
         background: linear-gradient(#1f0021, #000);
@@ -156,7 +162,7 @@ label {
     }
 
     #w-enter:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 rgb(50, 50, 50); }
-    #w-enter:active { transform: translate(1px, 1px); box-shadow: 3px 3px 0 rgb(50, 50, 50); }
+    #w-enter:active { transform: translate(2px, 2px); box-shadow: none; }
 
     #group-tree { filter: brightness(0.4); }
 
