@@ -31,8 +31,8 @@ body {
     border-radius: 12px;
     padding: 32px 20px;
     margin: 0 24px;
-    z-index: 1000;
-    backdrop-filter: blur(10px);
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.5);
 }
 
 #w-h1 {
@@ -40,17 +40,11 @@ body {
     font-size: 2.2rem;
 }
 
-.w-tip {
-    font-size: 12px;
-    margin-bottom: 16px;
-}
-
 #w-enter {
-    background-color: #c0deff;
+    background-color: white;
     padding: 20px 70px;
     border: 2px solid black;
     border-radius: 12px;
-    box-shadow: 4px 4px 0 black;
     cursor: pointer;
     transition: all 0.12s ease;
     user-select: none;
@@ -58,7 +52,7 @@ body {
     -webkit-tap-highlight-color: transparent;
 }
 
-#w-enter:active { transform: translate(2px, 2px); box-shadow: none; }
+#w-enter:active { transform: scale(0.95); }
 
 /************/
 /* Elements */
@@ -113,44 +107,13 @@ body {
     color-scheme: light;
 }
 
-label {
-    cursor: pointer;
-}
-
-#w-controls-toggle,
-#w-controls-toggle + label {
-    vertical-align: middle;
-}
-
-#w-controls-toggle {
-    vertical-align: center;
-    accent-color: black;
-    cursor: pointer;
-    height: 15px;
-    width: 15px;
-    transition: all 0.12s ease;
-}
-
-#w-controls-toggle:active {
-    transform: scale(0.95);
-}
-
-@media (hover: hover) {
-    #w-enter:hover {
-        transform: translate(-2px, -2px);
-        box-shadow: 6px 6px 0 black;
-    }
-}
-
 @media (prefers-color-scheme: dark) {
     body {
         background: linear-gradient(#1f0021, #000);
         color: rgb(100, 100, 100);
     }
 
-    #welcome-container { border: 4px solid rgb(20, 20, 20); }
-
-    #w-controls-toggle { accent-color: white; }
+    #welcome-container { border: 4px solid rgb(113, 113, 113); }
 
     #black-noise { color-scheme: dark; }
 

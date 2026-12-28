@@ -10,40 +10,23 @@
         <meta name="color-scheme" content="light dark"> <!-- For iOS -->
         <link rel="stylesheet" href="style.css?v=3">
         <link rel="icon" type="image/png" href="assets/favicon.png">
-        <!--------->
+
         <!-- SEO -->
-        <!--------->
+        <!-- General -->
         <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
         <meta name="description" content="A simple zen island with black noise.">
         <meta name="author" content="JC">
         
+        <!-- Crawlers -->
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://mr-sunset.github.io/zen">
         <meta property="og:title" content="Zen Island">
         <meta property="og:description" content="A simple zen island with black noise.">
-        <meta property="og:image" content=https://mr-sunset.github.io/zen/assets/favicon.png"">        
-
-        <meta name="twitter:card" content="summary">
-        <meta name="twitter:url" content="https://mr-sunset.github.io/zen"
-        <meta name="twitter:title" content="Zen Island">
-        <meta name="twitter:description" content="A simple zen island with black noise.">
-        <meta name="twitter:image" content=https://mr-sunset.github.io/zen/favicon.png"">
+        <meta property="og:image" content="https://mr-sunset.github.io/zen/assets/favicon.png">        
     </head>
 
     <body ontouchstart="">
-        <audio src="assets/black-noise.ogg" id="black-noise" autoplay loop></audio>
-
-        <div id="welcome-container">
-            <h1 id="w-h1">Zen</h1>
-            <p id="w-desc">A simple landscape with black noise.</p>
-            <p class="w-tip"><em>Enabling controls allows for volume control and pausing. It's highly recommended to turn it on.</em></p>
-            <p class="w-tip"><em>You may need to enable and disable controls to start sound.</em></p>
-            
-            <input type="checkbox" id="w-controls-toggle"> 
-            <label for="w-controls-toggle">Controls</label> <br> <br>
-
-            <button id="w-enter">Enter Zen</button>
-        </div>
+        <audio src="assets/black-noise.ogg" id="black-noise" controls loop></audio>
 
         <div id="main-container">
             <img src="assets/sand.svg" alt="sand" id="sand" draggable="false" height="100">
